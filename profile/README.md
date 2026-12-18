@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img src="assets/logo-light.svg" alt="HelloLeo" height="64">
+    <img src="assets/logo-light.svg" alt="helloleo" height="64">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 
 ---
 
-HelloLeo connects to Odoo, NetSuite, SAP, Business Central and other ERPs. Describe what you need in plain words: Leo builds the app or sets up the agent, and it runs on your live data.
+helloleo connects to Odoo, NetSuite, SAP, Business Central and other ERPs. Describe what you need in plain words: Leo builds the app or sets up the agent, and it runs on your live data.
 
 - **Apps:** dashboards, portals and internal tools on top of your ERP.
 - **Agents:** colleagues that answer questions, follow up and run routines in your systems.
